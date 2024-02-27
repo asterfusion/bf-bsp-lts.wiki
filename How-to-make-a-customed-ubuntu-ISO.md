@@ -1,6 +1,6 @@
 
 ```
-#The belowing steps have been verified in an ubuntu 18.04 contianer.
+# The belowing steps have been verified in an ubuntu 18.04 contianer.
 VERSION=1.1
 ```
 

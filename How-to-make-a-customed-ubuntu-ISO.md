@@ -95,13 +95,14 @@ history -c
 exit
 ```
 
-## make squashfs
+## Generate new squashfs
 ```
 sudo ./mount.sh -u squashfs-root/
 mv filesystem.squashfs filesystem-fs.squashfs
 sudo mksquashfs squashfs-root/ filesystem.squashfs
 ```
 
+## Created new ISO
 ```
 #
 # Open offical ubuntu-18.04.6-live-server-amd64.iso via UltraISO

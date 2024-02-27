@@ -88,19 +88,16 @@ systemctl enable getty@ttyS4
 # Install custom applications
 ```
 
-# Exit from rootfs
+## Exit from rootfs
 ```
 rm ~/.bash_history 
 history -c
 exit
 ```
 
-# Unmount
-```
-sudo ./mount.sh -u squashfs-root/
-```
 ## make squashfs
 ```
+sudo ./mount.sh -u squashfs-root/
 mv filesystem.squashfs filesystem-fs.squashfs
 sudo mksquashfs squashfs-root/ filesystem.squashfs
 ```

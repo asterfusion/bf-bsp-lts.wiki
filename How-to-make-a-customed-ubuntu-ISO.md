@@ -102,7 +102,7 @@ mv filesystem.squashfs filesystem-fs.squashfs
 sudo mksquashfs squashfs-root/ filesystem.squashfs
 ```
 
-## Created new ISO
+## Create new ISO
 ```
 #
 # Open offical ubuntu-18.04.6-live-server-amd64.iso via UltraISO

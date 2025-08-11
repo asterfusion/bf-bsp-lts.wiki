@@ -1,13 +1,6 @@
 
+## Prepare host for `mksquashfs`
 ```
-# The belowing steps have been verified in an ubuntu 18.04 contianer.
-VERSION=1.1
-```
-
-## Prepare docker for `mksquashfs`
-```
-docker pull ubuntu:18.04
-docker run -it --privileged=true ubuntu:18.04 /bin/bash
 sudo apt-get update
 sudo apt-get install squashfs-tools python
 ```
